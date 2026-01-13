@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:stay_nusantara/pages/detail_page.dart';
-import 'package:stay_nusantara/pages/home.dart';
+import 'package:stay_nusantara/pages/signup.dart';
 
 void main() {
   runApp(const MyApp());
@@ -18,7 +18,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: DetailPage(),
+      home: SignUpPage(),
     );
   }
 }
